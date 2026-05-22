@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       TOP BAR — clock, date, weather
+  ═══════════════════════════════════════════ -->
+  <header class="topbar">
+    <div class="topbar__left">
+      <div class="clock" id="clock">00:00</div>
+      <div class="date" id="date">—</div>
+    </div>
+
+    <div class="topbar__center">
+      <blockquote class="quote" id="quote">
+        <span class="quote__text">Loading quote…</span>
+        <cite class="quote__author"></cite>
+      </blockquote>
+    </div>
+
+    <div class="topbar__right">
+      <div class="weather" id="weather">
+        <span class="weather__icon" id="weather-icon">⋯</span>
+        <span class="weather__temp" id="weather-temp">—</span>
+        <span class="weather__desc" id="weather-desc">Loading…</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ═══════════════════════════════════════════
+       MAIN GRID — calendar + todos side by side
+  ═══════════════════════════════════════════ -->
+  <main class="main-grid">
+
+    <!-- Calendar Events -->
+    <section class="card card--calendar" aria-label="Upcoming Events">
+      <h2 class="card__title">
+        <span class="card__icon">📅</span> Upcoming Events
+      </h2>
+      <div class="card__body" id="calendar-events">
+        <div class="skeleton-list">
+          <div class="skeleton"></div>
+          <div class="skeleton"></div>
+          <div class="skeleton"></div>
+        </div>
+      </div>
+      <p class="card__auth-hint" id="calendar-hint" hidden>
+        <a href="#" id="calendar-auth-btn" class="auth-btn">Connect Google Calendar →</a>
+      </p>
+    </section>
+
+    <!-- To-Do List -->
+    <section class="card card--todos" aria-label="To-Do List">
+      <h2 class="card__title">
+        <span class="card__icon">✅</span> To-Do
+      </h2>
+      <div class="card__body" id="todo-list">
+        <div class="skeleton-list">
+          <div class="skeleton"></div>
+          <div class="skeleton"></div>
+          <div class="skeleton"></div>
+        </div>
+      </div>
+      <p class="card__auth-hint" id="todo-hint" hidden>
+        <a href="#" id="todo-auth-btn" class="auth-btn">Connect Todoist →</a>
+      </p>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════════
+       RECIPE TICKER — smooth horizontal scroll
+  ═══════════════════════════════════════════ -->
+  <section class="recipe-strip" aria-label="Recipe Ideas">
+    <div class="recipe-strip__label">🍳 Recipe Ideas</div>
+    <div class="recipe-strip__track-wrapper">
+      <div class="recipe-strip__track" id="recipe-track">
+        <!-- cards injected by recipes.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       SCRIPTS — config first, then modules, then app
+  ═══════════════════════════════════════════ -->
+  <script src="js/config.js"></script>
+  <script src="js/modules/clock.js"></script>
+  <script src="js/modules/quote.js"></script>
+  <script src="js/modules/weather.js"></script>
+  <script src="js/modules/calendar.js"></script>
+  <script src="js/modules/todos.js"></script>
+  <script src="js/modules/recipes.js"></script>
+  <script src="js/app.js"></script>
+
+</body>
+</html>
