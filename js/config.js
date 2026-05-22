@@ -24,8 +24,8 @@ window.CONFIG = {
   //   4. Add https://<your-github-username>.github.io to Authorised JS origins
   //   5. Paste your Client ID and API Key below
   google: {
-    clientId: 'YOUR_GOOGLE_CLIENT_ID.apps.googleusercontent.com',
-    apiKey:   'YOUR_GOOGLE_API_KEY',
+    clientId: '897124850428-ib93jivr30cttds5ba9vmlhj22f00vr8.apps.googleusercontent.com',
+    apiKey:   'AIzaSyCjanOgZ-kSklZUQvlRtMDeVqRpMJtOv38',
     // How many upcoming days to show
     daysAhead: 7,
     // Max events to display
@@ -41,7 +41,7 @@ window.CONFIG = {
   //      in README.md. Alternatively set useProxy: false and tasks
   //      show as demo data.
   todoist: {
-    token:    'YOUR_TODOIST_API_TOKEN',
+    token:    'eb253fa879d7b7bc4e3fa07b85f34f526f6b153b',
     // Filter string (Todoist filter syntax). Examples:
     //   'today | overdue'   — today and overdue
     //   '#Work & today'     — Work project, today
@@ -49,7 +49,7 @@ window.CONFIG = {
     filter:   'today | overdue',
     maxItems: 10,
     // Set to your Cloudflare Worker URL if you set one up, else leave ''
-    proxyUrl: '',
+    proxyUrl: 'https://todoist-proxy.sia-ansari11.workers.dev/',
   },
 
   // ─── Recipes ───────────────────────────────────────────────
